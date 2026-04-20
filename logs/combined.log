@@ -1,0 +1,816 @@
+2026-04-19 20:49:49.872 [info]: [API] PUT /brandsList | Data: {}
+2026-04-19 20:49:49.894 [info]: [API] GET /brandsList | Params: {}
+2026-04-19 20:49:50.017 [info]: [API] GET /productsList | Params: {}
+2026-04-19 20:49:50.167 [info]: [API] POST /productsList | Data: {}
+2026-04-19 20:49:51.256 [info]: [API] PUT /brandsList → 403 Forbidden
+2026-04-19 20:49:51.258 [error]: [API] Error response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font:small sans-serif; background:#eee; color:#000; }
+    body>div { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 span { font-size
+2026-04-19 20:49:51.723 [info]: [API] POST /productsList → 403 Forbidden
+2026-04-19 20:49:51.725 [error]: [API] Error response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font:small sans-serif; background:#eee; color:#000; }
+    body>div { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 span { font-size
+2026-04-19 20:49:52.069 [info]: [API] GET /brandsList → 200 OK
+2026-04-19 20:49:52.074 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automati
+2026-04-19 20:49:52.439 [info]: [API] GET /productsList → 200 OK
+2026-04-19 20:49:52.462 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automati
+2026-04-19 20:49:53.721 [info]: [API] PUT /brandsList | Data: {}
+2026-04-19 20:49:54.288 [info]: [API] POST /productsList | Data: {}
+2026-04-19 20:49:54.615 [info]: [API] GET /brandsList | Params: {}
+2026-04-19 20:49:54.799 [info]: [API] GET /productsList | Params: {}
+2026-04-19 20:49:54.900 [info]: [API] PUT /brandsList → 403 Forbidden
+2026-04-19 20:49:54.906 [error]: [API] Error response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font:small sans-serif; background:#eee; color:#000; }
+    body>div { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 span { font-size
+2026-04-19 20:49:54.931 [info]: [API] POST /productsList → 403 Forbidden
+2026-04-19 20:49:54.938 [error]: [API] Error response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font:small sans-serif; background:#eee; color:#000; }
+    body>div { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 span { font-size
+2026-04-19 20:49:55.947 [info]: [API] GET /productsList → 200 OK
+2026-04-19 20:49:55.953 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automati
+2026-04-19 20:49:56.300 [info]: [API] GET /brandsList → 200 OK
+2026-04-19 20:49:56.305 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automati
+2026-04-19 20:49:56.823 [info]: [API] POST /searchProduct | Data: {"search_product":"top"}
+2026-04-19 20:49:56.829 [info]: [API] POST /searchProduct | Data: {}
+2026-04-19 20:49:57.531 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:49:57.535 [error]: [API] Error response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font:small sans-serif; background:#eee; color:#000; }
+    body>div { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 span { font-size
+2026-04-19 20:49:58.086 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:49:58.092 [error]: [API] Error response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font:small sans-serif; background:#eee; color:#000; }
+    body>div { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 span { font-size
+2026-04-19 20:49:59.246 [info]: [API] POST /searchProduct | Data: {"search_product":"top"}
+2026-04-19 20:49:59.460 [info]: [API] POST /searchProduct | Data: {}
+2026-04-19 20:50:00.530 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:50:00.533 [error]: [API] Error response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font:small sans-serif; background:#eee; color:#000; }
+    body>div { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 span { font-size
+2026-04-19 20:50:00.562 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:50:00.564 [error]: [API] Error response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * { padding:0; }
+    body { font:small sans-serif; background:#eee; color:#000; }
+    body>div { border-bottom:1px solid #ddd; }
+    h1 { font-weight:normal; margin-bottom:.4em; }
+    h1 span { font-size
+2026-04-19 20:51:19.062 [info]: [API] POST /searchProduct | Data: {}
+2026-04-19 20:51:19.067 [info]: [API] GET /productsList | Params: {}
+2026-04-19 20:51:19.126 [info]: [API] POST /productsList | Data: {}
+2026-04-19 20:51:19.236 [info]: [API] POST /searchProduct | Data: {"search_product":"top"}
+2026-04-19 20:51:20.366 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:51:20.369 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:51:20.444 [info]: [API] POST /productsList → 403 Forbidden
+2026-04-19 20:51:20.449 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:51:20.535 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:51:20.539 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:51:21.980 [info]: [API] GET /productsList → 200 OK
+2026-04-19 20:51:21.987 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automation practice">
+	<meta name="robots" content="index"/>
+	<meta name="keywords" content="Automation Exer
+2026-04-19 20:51:22.261 [info]: [API] POST /searchProduct | Data: {}
+2026-04-19 20:51:22.391 [info]: [API] POST /productsList | Data: {}
+2026-04-19 20:51:22.527 [info]: [API] POST /searchProduct | Data: {"search_product":"top"}
+2026-04-19 20:51:23.264 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:51:23.268 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:51:23.553 [info]: [API] POST /productsList → 403 Forbidden
+2026-04-19 20:51:23.556 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:51:23.725 [info]: [API] GET /productsList | Params: {}
+2026-04-19 20:51:24.558 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:51:24.566 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:51:26.900 [info]: [API] GET /productsList → 200 OK
+2026-04-19 20:51:26.903 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automation practice">
+	<meta name="robots" content="index"/>
+	<meta name="keywords" content="Automation Exer
+2026-04-19 20:53:08.486 [info]: [API] PUT /brandsList | Data: {}
+2026-04-19 20:53:08.505 [info]: [API] GET /brandsList | Params: {}
+2026-04-19 20:53:08.513 [info]: [API] GET /productsList | Params: {}
+2026-04-19 20:53:08.529 [info]: [API] POST /productsList | Data: {}
+2026-04-19 20:53:09.779 [info]: [API] PUT /brandsList → 403 Forbidden
+2026-04-19 20:53:09.779 [info]: [API] POST /productsList → 403 Forbidden
+2026-04-19 20:53:09.784 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:53:09.784 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:53:11.230 [info]: [API] GET /brandsList → 200 OK
+2026-04-19 20:53:11.243 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automation practice">
+	<meta name="robots" content="index"/>
+	<meta name="keywords" content="Automation Exer
+2026-04-19 20:53:11.529 [info]: [API] POST /productsList | Data: {}
+2026-04-19 20:53:11.530 [info]: [API] PUT /brandsList | Data: {}
+2026-04-19 20:53:11.711 [info]: [API] GET /productsList → 200 OK
+2026-04-19 20:53:11.722 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automation practice">
+	<meta name="robots" content="index"/>
+	<meta name="keywords" content="Automation Exer
+2026-04-19 20:53:12.253 [info]: [API] POST /productsList → 403 Forbidden
+2026-04-19 20:53:12.261 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:53:12.805 [info]: [API] PUT /brandsList → 403 Forbidden
+2026-04-19 20:53:12.808 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:53:13.666 [info]: [API] GET /brandsList | Params: {}
+2026-04-19 20:53:13.962 [info]: [API] GET /productsList | Params: {}
+2026-04-19 20:53:14.813 [info]: [API] POST /searchProduct | Data: {"search_product":"top"}
+2026-04-19 20:53:15.273 [info]: [API] POST /searchProduct | Data: {}
+2026-04-19 20:53:15.406 [info]: [API] GET /brandsList → 200 OK
+2026-04-19 20:53:15.410 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automation practice">
+	<meta name="robots" content="index"/>
+	<meta name="keywords" content="Automation Exer
+2026-04-19 20:53:15.714 [info]: [API] GET /productsList → 200 OK
+2026-04-19 20:53:15.716 [warn]: [API] Could not parse response body: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is for automation practice">
+	<meta name="robots" content="index"/>
+	<meta name="keywords" content="Automation Exer
+2026-04-19 20:53:15.901 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:53:15.902 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:53:17.105 [info]: [API] POST /searchProduct | Data: {}
+2026-04-19 20:53:17.985 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:53:17.986 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:53:18.259 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:53:18.263 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:53:19.190 [info]: [API] POST /searchProduct | Data: {"search_product":"top"}
+2026-04-19 20:53:20.174 [info]: [API] POST /searchProduct → 403 Forbidden
+2026-04-19 20:53:20.176 [warn]: [API] Could not parse response body: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="robots" content="NONE,NOARCHIVE">
+  <title>403 Forbidden</title>
+  <style type="text/css">
+    html * { padding:0; margin:0; }
+    body * { padding:10px 20px; }
+    body * * {
+2026-04-19 20:55:11.201 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Mac Veum","email":"test_mo5x3knv_bYI1f@mailinator.com","password":"Test@P21EC5Ez","title":"Mrs","birth_date":"22","birth_month":"5","birth_year":"1991","firstname":"Mac","lastname":"Veum","company":"Ruecker - Beahan","address1":"6848 Aida Grove","address2":"Suite 271","country":"Canada","zipcode":"79447","state":"Louisiana","city":"Fort Angelica","mobile_number":"(780) 819-8823"}
+2026-04-19 20:55:11.353 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Kamren Wunsch","email":"test_mo5x3ks6_xMkoq@mailinator.com","password":"Test@ewJcOwrR","title":"Mr","birth_date":"27","birth_month":"8","birth_year":"1976","firstname":"Kamren","lastname":"Wunsch","company":"Hickle and Sons","address1":"7377 Oak Street","address2":"Apt. 472","country":"New Zealand","zipcode":"03094","state":"Minnesota","city":"Carolina","mobile_number":"(944) 812-8582"}
+2026-04-19 20:55:11.432 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Tia Nikolaus","email":"test_mo5x3kul_sEKpl@mailinator.com","password":"Test@NNFoWdUB","title":"Mrs","birth_date":"25","birth_month":"12","birth_year":"1995","firstname":"Tia","lastname":"Nikolaus","company":"Rodriguez - Schimmel","address1":"59709 Norene Ramp","address2":"Suite 480","country":"United States","zipcode":"48797","state":"New York","city":"Mazieberg","mobile_number":"(954) 728-4148"}
+2026-04-19 20:55:11.445 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Orin Rempel-Roob","email":"test_mo5x3kvb_PIFWf@mailinator.com","password":"Test@89D1kZTN","title":"Mrs","birth_date":"20","birth_month":"4","birth_year":"1984","firstname":"Orin","lastname":"Rempel-Roob","company":"Abbott - Barrows","address1":"295 Green Lane","address2":"Apt. 909","country":"Singapore","zipcode":"51116","state":"New York","city":"Kayastad","mobile_number":"(387) 964-7013"}
+2026-04-19 20:55:12.583 [info]: [API] POST /createAccount → 200 OK
+2026-04-19 20:55:12.614 [info]: [API] POST /createAccount → 200 OK
+2026-04-19 20:55:12.619 [info]: [API] POST https://www.automationexercise.com/api/verifyLogin | Data: {"email":"nonexistent_user_xyz@fake.com","password":"WrongPass123"}
+2026-04-19 20:55:12.657 [info]: [API] DELETE https://www.automationexercise.com/api/verifyLogin | Data: {}
+2026-04-19 20:55:12.662 [info]: [API] POST /createAccount → 200 OK
+2026-04-19 20:55:12.708 [info]: [API] POST /createAccount → 200 OK
+2026-04-19 20:55:12.738 [info]: [API] POST https://www.automationexercise.com/api/verifyLogin | Data: {"password":"somepassword"}
+2026-04-19 20:55:12.772 [info]: [API] POST https://www.automationexercise.com/api/verifyLogin | Data: {"email":"test_mo5x3kvb_PIFWf@mailinator.com","password":"Test@89D1kZTN"}
+2026-04-19 20:55:12.988 [info]: [API] POST /verifyLogin → 200 OK
+2026-04-19 20:55:13.022 [info]: [API] DELETE /verifyLogin → 200 OK
+2026-04-19 20:55:13.036 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo5x3knv_bYI1f@mailinator.com","password":"Test@P21EC5Ez"}
+2026-04-19 20:55:13.083 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo5x3ks6_xMkoq@mailinator.com","password":"Test@ewJcOwrR"}
+2026-04-19 20:55:13.118 [info]: [API] POST /verifyLogin → 200 OK
+2026-04-19 20:55:13.178 [info]: [API] POST /verifyLogin → 200 OK
+2026-04-19 20:55:13.180 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo5x3kul_sEKpl@mailinator.com","password":"Test@NNFoWdUB"}
+2026-04-19 20:55:13.223 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo5x3kvb_PIFWf@mailinator.com","password":"Test@89D1kZTN"}
+2026-04-19 20:55:13.348 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-19 20:55:13.370 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-19 20:55:13.378 [info]: [API] GET https://www.automationexercise.com/api/brandsList | Params: {}
+2026-04-19 20:55:13.401 [info]: [API] PUT https://www.automationexercise.com/api/brandsList | Data: {}
+2026-04-19 20:55:13.507 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-19 20:55:13.539 [info]: [API] GET https://www.automationexercise.com/api/productsList | Params: {}
+2026-04-19 20:55:13.543 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-19 20:55:13.583 [info]: [API] POST https://www.automationexercise.com/api/productsList | Data: {}
+2026-04-19 20:55:13.675 [info]: [API] GET /brandsList → 200 OK
+2026-04-19 20:55:13.686 [info]: [API] PUT /brandsList → 200 OK
+2026-04-19 20:55:13.753 [info]: [API] POST https://www.automationexercise.com/api/searchProduct | Data: {}
+2026-04-19 20:55:13.757 [info]: [API] POST https://www.automationexercise.com/api/searchProduct | Data: {"search_product":"top"}
+2026-04-19 20:55:13.883 [info]: [API] POST /productsList → 200 OK
+2026-04-19 20:55:13.914 [info]: [API] GET /productsList → 200 OK
+2026-04-19 20:55:13.949 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Norval Stiedemann","email":"test_mo5x3mu4_HfUSb@mailinator.com","password":"Test@2jcQsS6b","title":"Mrs","birth_date":"9","birth_month":"12","birth_year":"1987","firstname":"Norval","lastname":"Stiedemann","company":"Prosacco Group","address1":"119 Laurel Creek","address2":"Suite 970","country":"Singapore","zipcode":"29096","state":"Vermont","city":"Lake Kasey","mobile_number":"(552) 913-7812"}
+2026-04-19 20:55:14.039 [info]: [API] POST /searchProduct → 200 OK
+2026-04-19 20:55:14.082 [info]: [API] POST /searchProduct → 200 OK
+2026-04-19 20:55:14.288 [info]: [API] POST /createAccount → 200 OK
+2026-04-19 20:55:14.292 [info]: [API] GET https://www.automationexercise.com/api/getUserDetailByEmail | Params: {"email":"test_mo5x3mu4_HfUSb@mailinator.com"}
+2026-04-19 20:55:14.608 [info]: [API] GET /getUserDetailByEmail → 200 OK
+2026-04-19 20:55:14.620 [info]: [API] PUT https://www.automationexercise.com/api/updateAccount | Data: {"name":"Norval Stiedemann","email":"test_mo5x3mu4_HfUSb@mailinator.com","password":"Test@2jcQsS6b","title":"Mrs","birth_date":"9","birth_month":"12","birth_year":"1987","firstname":"Norval","lastname":"Stiedemann","company":"Updated Company Inc.","address1":"119 Laurel Creek","address2":"Suite 970","country":"Singapore","zipcode":"29096","state":"Vermont","city":"Lake Kasey","mobile_number":"(552) 913-7812"}
+2026-04-19 20:55:14.936 [info]: [API] PUT /updateAccount → 200 OK
+2026-04-19 20:55:14.940 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo5x3mu4_HfUSb@mailinator.com","password":"Test@2jcQsS6b"}
+2026-04-19 20:55:15.253 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-19 21:06:04.703 [info]: Navigating to: /
+2026-04-19 21:06:07.354 [info]: Verifying home page is visible
+2026-04-19 21:06:07.401 [info]: Clicking Signup/Login link
+2026-04-19 21:06:08.370 [info]: Verifying signup form is visible
+2026-04-19 21:06:08.429 [info]: Starting signup with name: Rafaela Kuphal, email: test_mo5xhkxz_ERZGM@mailinator.com
+2026-04-19 21:06:08.816 [info]: Verifying account information form is visible
+2026-04-19 21:06:11.318 [info]: Navigating to: /
+2026-04-19 21:06:14.497 [info]: Verifying home page is visible
+2026-04-19 21:06:14.571 [info]: Clicking Signup/Login link
+2026-04-19 21:06:15.618 [info]: Verifying signup form is visible
+2026-04-19 21:06:15.712 [info]: Starting signup with name: Albina Littel, email: test_mo5xhq1w_rFd2t@mailinator.com
+2026-04-19 21:06:16.294 [info]: Verifying account information form is visible
+2026-04-19 21:07:11.730 [info]: Navigating to: /
+2026-04-19 21:07:11.727 [info]: Navigating to: /
+2026-04-19 21:07:11.813 [info]: Navigating to: /
+2026-04-19 21:07:11.830 [info]: Navigating to: /
+2026-04-19 21:07:14.081 [info]: Verifying home page is visible
+2026-04-19 21:07:14.170 [info]: Clicking Signup/Login link
+2026-04-19 21:07:14.220 [info]: Verifying home page is visible
+2026-04-19 21:07:14.325 [info]: Clicking Signup/Login link
+2026-04-19 21:07:14.341 [info]: Clicking Signup/Login link
+2026-04-19 21:07:14.904 [info]: Verifying signup form is visible
+2026-04-19 21:07:14.952 [info]: Starting signup with name: Kameron Trantow, email: test_mo5xj0kb_VPpyI@mailinator.com
+2026-04-19 21:07:15.020 [info]: Starting signup with name: Derrick Botsford, email: test_mo5xj0k9_8Npsu@mailinator.com
+2026-04-19 21:07:15.188 [info]: Verifying login form is visible
+2026-04-19 21:07:15.365 [info]: Logging in with email: invalid_nonexist@test.com
+2026-04-19 21:07:15.692 [info]: Verifying account information form is visible
+2026-04-19 21:07:15.692 [info]: Verifying account information form is visible
+2026-04-19 21:07:16.982 [info]: Verifying login error message
+2026-04-19 21:07:17.393 [info]: Navigating to: /
+2026-04-19 21:07:17.721 [info]: Clicking Signup/Login link
+2026-04-19 21:07:18.724 [info]: Starting signup with name: Lea McCullough, email: test_mo5xj0k8_EQ5cQ@mailinator.com
+2026-04-19 21:07:19.261 [info]: Clicking Products link
+2026-04-19 21:07:19.521 [info]: Verifying account information form is visible
+2026-04-19 21:07:19.603 [info]: Navigating to: /
+2026-04-19 21:07:19.891 [info]: Navigating to: /
+2026-04-19 21:07:20.214 [info]: Hover and add product 0 to cart
+2026-04-19 21:07:22.413 [info]: Verifying home page is visible
+2026-04-19 21:07:22.682 [info]: Clicking Signup/Login link
+2026-04-19 21:07:22.992 [info]: Verifying cart page is displayed
+2026-04-19 21:07:23.276 [info]: Clicking Proceed To Checkout
+2026-04-19 21:07:23.347 [info]: Clicking Signup/Login link
+2026-04-19 21:07:23.435 [info]: Verifying signup form is visible
+2026-04-19 21:07:23.468 [info]: Clicking Register/Login from checkout modal
+2026-04-19 21:07:23.716 [info]: Starting signup with name: Stanley Casper, email: test_mo5xj6mz_TjW0u@mailinator.com
+2026-04-19 21:07:23.928 [info]: Starting signup with name: Miracle Beer, email: test_mo5xj51q_gjC0z@mailinator.com
+2026-04-19 21:07:24.526 [info]: Verifying account information form is visible
+2026-04-19 21:07:24.926 [info]: Verifying account information form is visible
+2026-04-19 21:07:25.062 [info]: Starting signup with name: Viva Champlin, email: test_mo5xj6vw_rvIpg@mailinator.com
+2026-04-19 21:07:26.023 [info]: Navigating to: /
+2026-04-19 21:07:26.263 [info]: Verifying account information form is visible
+2026-04-19 21:07:27.463 [info]: Clicking Signup/Login link
+2026-04-19 21:07:28.618 [info]: Starting signup with name: Kendrick Gibson, email: test_mo5xjbod_J5xuM@mailinator.com
+2026-04-19 21:07:29.381 [info]: Verifying account information form is visible
+2026-04-19 21:07:30.170 [info]: Navigating to: /
+2026-04-19 21:07:32.074 [info]: Clicking Products link
+2026-04-19 21:07:33.570 [info]: Hover and add product 0 to cart
+2026-04-19 21:07:36.382 [info]: Verifying cart page is displayed
+2026-04-19 21:07:36.496 [info]: Clicking Proceed To Checkout
+2026-04-19 21:07:36.576 [info]: Clicking Register/Login from checkout modal
+2026-04-19 21:07:37.112 [info]: Starting signup with name: Crystal Reilly, email: test_mo5xjevt_lWggp@mailinator.com
+2026-04-19 21:07:37.745 [info]: Verifying account information form is visible
+2026-04-19 21:07:41.072 [info]: [API] GET https://www.automationexercise.com/api/brandsList | Params: {}
+2026-04-19 21:07:41.246 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Isadore Lind","email":"test_mo5xjng4_7dpgH@mailinator.com","password":"Test@E9xcXrsU","title":"Mrs","birth_date":"20","birth_month":"8","birth_year":"1990","firstname":"Isadore","lastname":"Lind","company":"Moore, Bogisich and Wisoky","address1":"93331 Polly Green","address2":"Suite 364","country":"Singapore","zipcode":"34160","state":"Minnesota","city":"Andychester","mobile_number":"(681) 673-2493"}
+2026-04-19 21:07:42.329 [info]: [API] GET /brandsList → 200 OK
+2026-04-19 21:07:42.382 [info]: [API] POST /createAccount → 200 OK
+2026-04-19 21:07:42.418 [info]: [API] POST https://www.automationexercise.com/api/verifyLogin | Data: {"email":"test_mo5xjng4_7dpgH@mailinator.com","password":"Test@E9xcXrsU"}
+2026-04-19 21:07:42.524 [info]: [API] GET https://www.automationexercise.com/api/productsList | Params: {}
+2026-04-19 21:07:42.644 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Berneice Rau","email":"test_mo5xjoj6_D1PLX@mailinator.com","password":"Test@otFxjtUw","title":"Mr","birth_date":"16","birth_month":"2","birth_year":"1998","firstname":"Berneice","lastname":"Rau","company":"Stanton, Dare and O'Connell","address1":"870 Alexandrine Wells","address2":"Suite 199","country":"Singapore","zipcode":"92332","state":"New Hampshire","city":"Tatyanaborough","mobile_number":"(922) 702-4744"}
+2026-04-19 21:07:42.791 [info]: [API] POST /verifyLogin → 200 OK
+2026-04-19 21:07:42.822 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo5xjng4_7dpgH@mailinator.com","password":"Test@E9xcXrsU"}
+2026-04-19 21:07:42.955 [info]: [API] POST /createAccount → 200 OK
+2026-04-19 21:07:42.959 [info]: [API] GET https://www.automationexercise.com/api/getUserDetailByEmail | Params: {"email":"test_mo5xjoj6_D1PLX@mailinator.com"}
+2026-04-19 21:07:43.108 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-19 21:07:43.170 [info]: [API] POST https://www.automationexercise.com/api/searchProduct | Data: {"search_product":"top"}
+2026-04-19 21:07:43.250 [info]: [API] GET /getUserDetailByEmail → 200 OK
+2026-04-19 21:07:43.255 [info]: [API] PUT https://www.automationexercise.com/api/updateAccount | Data: {"name":"Berneice Rau","email":"test_mo5xjoj6_D1PLX@mailinator.com","password":"Test@otFxjtUw","title":"Mr","birth_date":"16","birth_month":"2","birth_year":"1998","firstname":"Berneice","lastname":"Rau","company":"Updated Company Inc.","address1":"870 Alexandrine Wells","address2":"Suite 199","country":"Singapore","zipcode":"92332","state":"New Hampshire","city":"Tatyanaborough","mobile_number":"(922) 702-4744"}
+2026-04-19 21:07:43.549 [info]: [API] PUT /updateAccount → 200 OK
+2026-04-19 21:07:43.552 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo5xjoj6_D1PLX@mailinator.com","password":"Test@otFxjtUw"}
+2026-04-19 21:07:43.845 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-19 21:07:44.255 [info]: [API] POST /searchProduct → 200 OK
+2026-04-19 21:07:45.444 [info]: [API] GET /productsList → 200 OK
+2026-04-20 09:39:10.720 [info]: Navigating to: /
+2026-04-20 09:39:12.730 [info]: Verifying home page is visible
+2026-04-20 09:39:12.785 [info]: Clicking Signup/Login link
+2026-04-20 09:39:13.707 [info]: Verifying signup form is visible
+2026-04-20 09:39:13.778 [info]: Starting signup with name: Brenna Ziemann, email: test_mo6oe2oz_SWiLq@mailinator.com
+2026-04-20 09:39:14.197 [info]: Verifying account information form is visible
+2026-04-20 09:39:16.791 [info]: Navigating to: /
+2026-04-20 09:39:17.751 [info]: Verifying home page is visible
+2026-04-20 09:39:17.837 [info]: Clicking Signup/Login link
+2026-04-20 09:39:18.782 [info]: Verifying signup form is visible
+2026-04-20 09:39:18.863 [info]: Starting signup with name: Gwen Hartmann, email: test_mo6oe7dv_pxirs@mailinator.com
+2026-04-20 09:39:19.280 [info]: Verifying account information form is visible
+2026-04-20 09:44:22.145 [info]: Navigating to: /
+2026-04-20 09:44:24.617 [info]: Verifying home page is visible
+2026-04-20 09:44:24.731 [info]: Clicking Signup/Login link
+2026-04-20 09:44:25.726 [info]: Verifying signup form is visible
+2026-04-20 09:44:25.785 [info]: Starting signup with name: Efren Torp, email: test_mo6okqzm_pdWqR@mailinator.com
+2026-04-20 09:44:26.213 [info]: Verifying account information form is visible
+2026-04-20 09:44:28.374 [info]: Navigating to: /
+2026-04-20 09:44:30.168 [info]: Verifying home page is visible
+2026-04-20 09:44:30.243 [info]: Clicking Signup/Login link
+2026-04-20 09:44:31.307 [info]: Verifying signup form is visible
+2026-04-20 09:44:31.360 [info]: Starting signup with name: Adelbert Stamm, email: test_mo6okvsp_2OHke@mailinator.com
+2026-04-20 09:44:31.807 [info]: Verifying account information form is visible
+2026-04-20 11:36:51.586 [info]: Navigating to: /
+2026-04-20 11:36:51.593 [info]: Navigating to: /
+2026-04-20 11:36:51.594 [info]: Navigating to: /
+2026-04-20 11:36:51.601 [info]: Navigating to: /
+2026-04-20 11:36:53.329 [info]: Clicking Signup/Login link
+2026-04-20 11:36:53.688 [info]: Verifying home page is visible
+2026-04-20 11:36:53.828 [info]: Clicking Signup/Login link
+2026-04-20 11:36:54.203 [info]: Starting signup with name: Raleigh Keeling, email: test_mo6sletf_nMRBW@mailinator.com
+2026-04-20 11:36:54.499 [info]: Verifying login form is visible
+2026-04-20 11:36:54.679 [info]: Logging in with email: invalid_nonexist@test.com
+2026-04-20 11:36:54.692 [info]: Verifying home page is visible
+2026-04-20 11:36:54.805 [info]: Clicking Signup/Login link
+2026-04-20 11:36:54.938 [info]: Verifying account information form is visible
+2026-04-20 11:36:55.155 [info]: Verifying login error message
+2026-04-20 11:36:55.320 [info]: Verifying signup form is visible
+2026-04-20 11:36:55.580 [info]: Starting signup with name: Jovany Nikolaus, email: test_mo6sletg_0J3IV@mailinator.com
+2026-04-20 11:36:55.774 [info]: Navigating to: /
+2026-04-20 11:36:55.799 [info]: Clicking Signup/Login link
+2026-04-20 11:36:56.092 [info]: Verifying account information form is visible
+2026-04-20 11:36:56.504 [info]: Starting signup with name: Ashton Kuphal, email: test_mo6sletn_1Tl2t@mailinator.com
+2026-04-20 11:36:57.071 [info]: Verifying account information form is visible
+2026-04-20 11:36:57.486 [info]: Clicking Signup/Login link
+2026-04-20 11:36:58.619 [info]: Starting signup with name: Madeline Romaguera, email: test_mo6sli58_MuJZx@mailinator.com
+2026-04-20 11:36:59.261 [info]: Navigating to: /
+2026-04-20 11:36:59.404 [info]: Navigating to: /
+2026-04-20 11:36:59.428 [info]: Verifying account information form is visible
+2026-04-20 11:37:00.872 [info]: Clicking Signup/Login link
+2026-04-20 11:37:01.616 [info]: Starting signup with name: Trey Cummerata, email: test_mo6slksd_xDTPm@mailinator.com
+2026-04-20 11:37:01.658 [info]: Verifying home page is visible
+2026-04-20 11:37:02.145 [info]: Clicking Signup/Login link
+2026-04-20 11:37:02.271 [info]: Navigating to: /
+2026-04-20 11:37:02.720 [info]: Verifying account information form is visible
+2026-04-20 11:37:02.749 [info]: Verifying signup form is visible
+2026-04-20 11:37:03.072 [info]: Starting signup with name: Randy Langosh, email: test_mo6slkv2_KWHSP@mailinator.com
+2026-04-20 11:37:03.641 [info]: Clicking Signup/Login link
+2026-04-20 11:37:03.667 [info]: Verifying account information form is visible
+2026-04-20 11:37:04.650 [info]: Starting signup with name: Felton Schowalter, email: test_mo6sln37_EVQLV@mailinator.com
+2026-04-20 11:37:05.192 [info]: Navigating to: /
+2026-04-20 11:37:05.570 [info]: Verifying account information form is visible
+2026-04-20 11:37:06.992 [info]: Clicking Signup/Login link
+2026-04-20 11:37:08.494 [info]: Starting signup with name: Dorris Schoen, email: test_mo6slpd5_zJsnW@mailinator.com
+2026-04-20 11:37:08.725 [info]: Navigating to: /
+2026-04-20 11:37:09.413 [info]: Verifying account information form is visible
+2026-04-20 11:37:09.611 [info]: Navigating to: /
+2026-04-20 11:37:10.256 [info]: Navigating to: /
+2026-04-20 11:37:10.570 [info]: Verifying home page is visible
+2026-04-20 11:37:10.722 [info]: Clicking Products link
+2026-04-20 11:37:11.459 [info]: Hover and add product 0 to cart
+2026-04-20 11:37:12.218 [info]: Verifying home page is visible
+2026-04-20 11:37:12.308 [info]: Viewing product at index: 0
+2026-04-20 11:37:12.981 [info]: Verifying product detail page
+2026-04-20 11:37:13.201 [info]: Hover and add product 1 to cart
+2026-04-20 11:37:13.390 [info]: Setting quantity to: 4
+2026-04-20 11:37:13.490 [info]: Clicking Add to Cart
+2026-04-20 11:37:13.578 [info]: Clicking Products link
+2026-04-20 11:37:14.448 [info]: Verifying cart page is displayed
+2026-04-20 11:37:14.981 [info]: Hover and add product 0 to cart
+2026-04-20 11:37:15.272 [info]: Navigating to: /
+2026-04-20 11:37:15.340 [info]: Verifying cart page is displayed
+2026-04-20 11:37:16.199 [info]: Navigating to: /
+2026-04-20 11:37:16.475 [info]: Navigating to: /
+2026-04-20 11:37:16.983 [info]: Verifying cart page is displayed
+2026-04-20 11:37:17.108 [info]: Removing product at index: 0
+2026-04-20 11:37:17.390 [info]: Scrolling to bottom
+2026-04-20 11:37:17.631 [info]: Verifying home page is visible
+2026-04-20 11:37:17.727 [info]: Scrolling to footer
+2026-04-20 11:37:18.061 [info]: Verifying recommended items visible
+2026-04-20 11:37:18.278 [info]: Subscribing with email: test_mo6slzid_YJLa@mailinator.com
+2026-04-20 11:37:18.736 [info]: Clicking Signup/Login link
+2026-04-20 11:37:19.185 [info]: Navigating to: /
+2026-04-20 11:37:19.864 [info]: Starting signup with name: Bernhard Yundt, email: test_mo6slxwk_RSVt5@mailinator.com
+2026-04-20 11:37:20.482 [info]: Verifying account information form is visible
+2026-04-20 11:37:22.106 [info]: Verifying home page is visible
+2026-04-20 11:37:22.141 [info]: Navigating to: /
+2026-04-20 11:37:22.333 [info]: Clicking Cart link
+2026-04-20 11:37:22.725 [info]: Scrolling to footer
+2026-04-20 11:37:23.492 [info]: Subscribing with email: test_mo6sm3j8_BV5U@mailinator.com
+2026-04-20 11:37:23.516 [info]: Navigating to: /
+2026-04-20 11:37:23.885 [info]: Navigating to: /
+2026-04-20 11:37:24.507 [info]: Scrolling to bottom
+2026-04-20 11:37:25.589 [info]: Verifying recommended items visible
+2026-04-20 11:37:25.932 [info]: Clicking Products link
+2026-04-20 11:37:25.997 [info]: Clicking Signup/Login link
+2026-04-20 11:37:27.081 [info]: Hover and add product 0 to cart
+2026-04-20 11:37:28.101 [info]: Starting signup with name: Obie Hammes, email: test_mo6sm3ii_XjMRL@mailinator.com
+2026-04-20 11:37:29.552 [info]: Verifying account information form is visible
+2026-04-20 11:37:30.145 [info]: Verifying cart page is displayed
+2026-04-20 11:37:30.261 [info]: Clicking Proceed To Checkout
+2026-04-20 11:37:30.408 [info]: Clicking Register/Login from checkout modal
+2026-04-20 11:37:30.818 [info]: Starting signup with name: Pierre Spinka, email: test_mo6sm3u2_qXmxG@mailinator.com
+2026-04-20 11:37:31.734 [info]: Verifying account information form is visible
+2026-04-20 11:37:35.336 [info]: Navigating to: /
+2026-04-20 11:37:35.428 [info]: Navigating to: /
+2026-04-20 11:37:35.569 [info]: Navigating to: /
+2026-04-20 11:37:36.914 [info]: Clicking Signup/Login link
+2026-04-20 11:37:37.928 [info]: Clicking Products link
+2026-04-20 11:37:38.036 [info]: Starting signup with name: Jed Pouros, email: test_mo6smcn4_KdDe2@mailinator.com
+2026-04-20 11:37:38.175 [info]: Clicking Signup/Login link
+2026-04-20 11:37:38.565 [info]: Hover and add product 0 to cart
+2026-04-20 11:37:38.856 [info]: Starting signup with name: Kennedi Rutherford, email: test_mo6smcta_H4JrJ@mailinator.com
+2026-04-20 11:37:39.478 [info]: Verifying account information form is visible
+2026-04-20 11:37:40.003 [info]: Verifying account information form is visible
+2026-04-20 11:37:40.598 [info]: Verifying cart page is displayed
+2026-04-20 11:37:40.677 [info]: Clicking Proceed To Checkout
+2026-04-20 11:37:40.725 [info]: Clicking Register/Login from checkout modal
+2026-04-20 11:37:41.118 [info]: Starting signup with name: Michelle Harber, email: test_mo6smcoc_ZDaSv@mailinator.com
+2026-04-20 11:37:41.846 [info]: Verifying account information form is visible
+2026-04-20 11:37:42.749 [info]: Navigating to: /
+2026-04-20 11:37:43.304 [info]: Navigating to: /
+2026-04-20 11:37:44.695 [info]: Clicking Signup/Login link
+2026-04-20 11:37:45.807 [info]: Starting signup with name: Shanon Bergstrom, email: test_mo6smicv_gjJtN@mailinator.com
+2026-04-20 11:37:45.996 [info]: Clicking Signup/Login link
+2026-04-20 11:37:46.796 [info]: Verifying account information form is visible
+2026-04-20 11:37:46.951 [info]: Navigating to: /
+2026-04-20 11:37:47.291 [info]: Starting signup with name: Sammie Stanton, email: test_mo6smisy_3GO0L@mailinator.com
+2026-04-20 11:37:48.079 [info]: Verifying account information form is visible
+2026-04-20 11:37:49.255 [info]: Clicking Signup/Login link
+2026-04-20 11:37:50.373 [info]: Navigating to: /
+2026-04-20 11:37:50.533 [info]: Starting signup with name: Chad Upton, email: test_mo6smljt_5uH3t@mailinator.com
+2026-04-20 11:37:51.089 [info]: Verifying account information form is visible
+2026-04-20 11:37:51.431 [info]: Navigating to: /
+2026-04-20 11:37:52.195 [info]: Navigating to: /
+2026-04-20 11:37:53.121 [info]: Clicking Products link
+2026-04-20 11:37:53.124 [info]: Clicking Products link
+2026-04-20 11:37:53.237 [info]: Verifying home page is visible
+2026-04-20 11:37:53.514 [info]: Clicking Contact Us link
+2026-04-20 11:37:54.145 [info]: Hover and add product 0 to cart
+2026-04-20 11:37:54.678 [info]: Verifying Get In Touch heading
+2026-04-20 11:37:54.861 [info]: Hover and add product 0 to cart
+2026-04-20 11:37:54.875 [info]: Filling contact form
+2026-04-20 11:37:55.098 [info]: Uploading file: D:\Ajay\Playwright FW\test-results\test-upload.txt
+2026-04-20 11:37:55.133 [info]: Submitting contact form
+2026-04-20 11:37:56.293 [info]: Navigating to: /
+2026-04-20 11:37:56.571 [info]: Clicking Proceed To Checkout
+2026-04-20 11:37:56.850 [info]: Clicking Register/Login from checkout modal
+2026-04-20 11:37:57.210 [info]: Verifying cart page is displayed
+2026-04-20 11:37:57.299 [info]: Starting signup with name: Garnett Wehner, email: test_mo6smp1x_sEm8O@mailinator.com
+2026-04-20 11:37:57.318 [info]: Removing product at index: 0
+2026-04-20 11:37:57.853 [info]: Verifying account information form is visible
+2026-04-20 11:37:58.242 [info]: Clicking Signup/Login link
+2026-04-20 11:38:00.048 [info]: Starting signup with name: Arvilla Wolf, email: test_mo6smst1_NYziP@mailinator.com
+2026-04-20 11:38:00.684 [info]: Verifying account information form is visible
+2026-04-20 11:38:01.247 [info]: Navigating to: /
+2026-04-20 11:38:02.915 [info]: Clicking Products link
+2026-04-20 11:38:04.038 [info]: Hover and add product 0 to cart
+2026-04-20 11:38:04.222 [info]: Navigating to: /
+2026-04-20 11:38:06.222 [info]: Verifying categories visible on sidebar
+2026-04-20 11:38:06.369 [info]: Clicking sub-category: Women > Dress
+2026-04-20 11:38:06.370 [info]: Expanding category: Women
+2026-04-20 11:38:07.231 [info]: Clicking Proceed To Checkout
+2026-04-20 11:38:07.464 [info]: Clicking Register/Login from checkout modal
+2026-04-20 11:38:07.872 [info]: Starting signup with name: Kaley Harvey-Ondricka, email: test_mo6smwmu_W9u71@mailinator.com
+2026-04-20 11:38:08.061 [info]: Verifying category page: Women - Dress Products
+2026-04-20 11:38:08.424 [info]: Verifying account information form is visible
+2026-04-20 11:38:08.477 [info]: Clicking sub-category: Men > Tshirts
+2026-04-20 11:38:08.477 [info]: Expanding category: Men
+2026-04-20 11:38:09.533 [info]: Navigating to: /
+2026-04-20 11:38:11.183 [info]: Navigating to: /
+2026-04-20 11:38:11.238 [info]: Verifying home page is visible
+2026-04-20 11:38:11.471 [info]: Clicking Contact Us link
+2026-04-20 11:38:12.560 [info]: Verifying Get In Touch heading
+2026-04-20 11:38:12.751 [info]: Filling contact form
+2026-04-20 11:38:13.164 [info]: Navigating to: /
+2026-04-20 11:38:13.524 [info]: Uploading file: D:\Ajay\Playwright FW\test-results\test-upload.txt
+2026-04-20 11:38:13.692 [info]: Submitting contact form
+2026-04-20 11:38:13.923 [info]: Clicking Home button
+2026-04-20 11:38:14.043 [info]: Verifying categories visible on sidebar
+2026-04-20 11:38:14.438 [info]: Clicking sub-category: Women > Dress
+2026-04-20 11:38:14.440 [info]: Expanding category: Women
+2026-04-20 11:38:14.649 [info]: Verifying home page is visible
+2026-04-20 11:38:15.537 [info]: Verifying home page is visible
+2026-04-20 11:38:15.657 [info]: Scrolling to bottom
+2026-04-20 11:38:16.265 [info]: Clicking scroll-up arrow
+2026-04-20 11:38:16.890 [info]: Verifying category page: Women - Dress Products
+2026-04-20 11:38:17.032 [info]: Clicking sub-category: Men > Tshirts
+2026-04-20 11:38:17.032 [info]: Expanding category: Men
+2026-04-20 11:38:17.376 [info]: Navigating to: /
+2026-04-20 11:38:20.487 [info]: Navigating to: /
+2026-04-20 11:38:21.029 [info]: Verifying home page is visible
+2026-04-20 11:38:21.074 [info]: Scrolling to bottom
+2026-04-20 11:38:21.101 [info]: Navigating to: /
+2026-04-20 11:38:21.619 [info]: Scrolling to top
+2026-04-20 11:38:22.476 [info]: Verifying home page is visible
+2026-04-20 11:38:22.674 [info]: Clicking Test Cases link
+2026-04-20 11:38:23.486 [info]: Verifying home page is visible
+2026-04-20 11:38:23.743 [info]: Scrolling to bottom
+2026-04-20 11:38:24.465 [info]: Clicking scroll-up arrow
+2026-04-20 11:38:24.711 [info]: Navigating to: /
+2026-04-20 11:38:25.787 [info]: Navigating to: /
+2026-04-20 11:38:27.122 [info]: Clicking Products link
+2026-04-20 11:38:27.698 [info]: Verifying home page is visible
+2026-04-20 11:38:28.230 [info]: Scrolling to bottom
+2026-04-20 11:38:29.299 [info]: Verifying All Products page
+2026-04-20 11:38:29.540 [info]: Viewing product at index: 0
+2026-04-20 11:38:30.465 [info]: Writing product review
+2026-04-20 11:38:31.287 [info]: Scrolling to top
+2026-04-20 11:38:32.389 [info]: Navigating to: /
+2026-04-20 11:38:34.754 [info]: Verifying home page is visible
+2026-04-20 11:38:34.815 [info]: Clicking Products link
+2026-04-20 11:38:35.843 [info]: Verifying All Products page
+2026-04-20 11:38:36.059 [info]: Viewing product at index: 0
+2026-04-20 11:38:37.152 [info]: Verifying product detail page
+2026-04-20 11:38:37.811 [info]: Navigating to: /
+2026-04-20 11:38:38.149 [info]: Navigating to: /
+2026-04-20 11:38:41.008 [info]: Clicking Products link
+2026-04-20 11:38:41.136 [info]: Verifying home page is visible
+2026-04-20 11:38:41.216 [info]: Clicking Products link
+2026-04-20 11:38:42.141 [info]: Clicking brand: Polo
+2026-04-20 11:38:42.223 [info]: Verifying All Products page
+2026-04-20 11:38:42.319 [info]: Searching for product: top
+2026-04-20 11:38:43.259 [info]: Verifying search results for: top
+2026-04-20 11:38:43.401 [info]: Clicking brand: H&M
+2026-04-20 11:44:29.948 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Beverly Cormier","email":"test_mo6sv8ks_aNCQD@mailinator.com","password":"Test@wJWcTCJH","title":"Mr","birth_date":"22","birth_month":"3","birth_year":"1983","firstname":"Beverly","lastname":"Cormier","company":"Yost and Sons","address1":"499 McDermott Summit","address2":"Suite 422","country":"Singapore","zipcode":"45416","state":"South Carolina","city":"North Calista","mobile_number":"(419) 220-5250"}
+2026-04-20 11:44:29.949 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Tristian Steuber","email":"test_mo6sv8kr_myQCo@mailinator.com","password":"Test@zuOVdkOK","title":"Mrs","birth_date":"11","birth_month":"9","birth_year":"1978","firstname":"Tristian","lastname":"Steuber","company":"Emard, Mraz and Lesch","address1":"525 Langworth Route","address2":"Apt. 110","country":"United States","zipcode":"02314","state":"Connecticut","city":"Schambergerville","mobile_number":"(326) 984-3301"}
+2026-04-20 11:44:29.951 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Astrid Raynor","email":"test_mo6sv8kx_N3TV1@mailinator.com","password":"Test@IKE77VAO","title":"Mrs","birth_date":"21","birth_month":"12","birth_year":"1971","firstname":"Astrid","lastname":"Raynor","company":"O'Connell - Stracke","address1":"378 Ansley Harbors","address2":"Apt. 946","country":"New Zealand","zipcode":"89097","state":"Florida","city":"Myrticeborough","mobile_number":"(811) 800-5283"}
+2026-04-20 11:44:29.951 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Rafaela Bruen","email":"test_mo6sv8kw_dB6zh@mailinator.com","password":"Test@XkgUZbbz","title":"Mrs","birth_date":"22","birth_month":"2","birth_year":"1977","firstname":"Rafaela","lastname":"Bruen","company":"Rippin, Rippin and Morar","address1":"26424 Judge Well","address2":"Suite 129","country":"Israel","zipcode":"89422","state":"Kentucky","city":"Lakeville","mobile_number":"(865) 720-5998"}
+2026-04-20 11:44:31.125 [info]: [API] POST /createAccount → 200 OK
+2026-04-20 11:44:31.139 [info]: [API] POST /createAccount → 200 OK
+2026-04-20 11:44:31.147 [info]: [API] DELETE https://www.automationexercise.com/api/verifyLogin | Data: {}
+2026-04-20 11:44:31.169 [info]: [API] POST https://www.automationexercise.com/api/verifyLogin | Data: {"email":"test_mo6sv8kx_N3TV1@mailinator.com","password":"Test@IKE77VAO"}
+2026-04-20 11:44:31.242 [info]: [API] POST /createAccount → 200 OK
+2026-04-20 11:44:31.278 [info]: [API] POST https://www.automationexercise.com/api/verifyLogin | Data: {"email":"nonexistent_user_xyz@fake.com","password":"WrongPass123"}
+2026-04-20 11:44:31.443 [info]: [API] POST /createAccount → 200 OK
+2026-04-20 11:44:31.465 [info]: [API] POST https://www.automationexercise.com/api/verifyLogin | Data: {"password":"somepassword"}
+2026-04-20 11:44:31.485 [info]: [API] DELETE /verifyLogin → 200 OK
+2026-04-20 11:44:31.487 [info]: [API] POST /verifyLogin → 200 OK
+2026-04-20 11:44:31.532 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo6sv8ks_aNCQD@mailinator.com","password":"Test@wJWcTCJH"}
+2026-04-20 11:44:31.532 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo6sv8kx_N3TV1@mailinator.com","password":"Test@IKE77VAO"}
+2026-04-20 11:44:31.649 [info]: [API] POST /verifyLogin → 200 OK
+2026-04-20 11:44:31.679 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo6sv8kw_dB6zh@mailinator.com","password":"Test@XkgUZbbz"}
+2026-04-20 11:44:31.783 [info]: [API] POST /verifyLogin → 200 OK
+2026-04-20 11:44:31.813 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo6sv8kr_myQCo@mailinator.com","password":"Test@zuOVdkOK"}
+2026-04-20 11:44:31.835 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-20 11:44:31.876 [info]: [API] GET https://www.automationexercise.com/api/brandsList | Params: {}
+2026-04-20 11:44:31.998 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-20 11:44:32.023 [info]: [API] PUT https://www.automationexercise.com/api/brandsList | Data: {}
+2026-04-20 11:44:32.109 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-20 11:44:32.143 [info]: [API] GET https://www.automationexercise.com/api/productsList | Params: {}
+2026-04-20 11:44:32.274 [info]: [API] DELETE /deleteAccount → 200 OK
+2026-04-20 11:44:32.299 [info]: [API] POST https://www.automationexercise.com/api/productsList | Data: {}
+2026-04-20 11:44:32.337 [info]: [API] PUT /brandsList → 200 OK
+2026-04-20 11:44:32.365 [info]: [API] POST https://www.automationexercise.com/api/searchProduct | Data: {"search_product":"top"}
+2026-04-20 11:44:32.486 [info]: [API] GET /productsList → 200 OK
+2026-04-20 11:44:32.557 [info]: [API] POST https://www.automationexercise.com/api/searchProduct | Data: {}
+2026-04-20 11:44:32.593 [info]: [API] GET /brandsList → 200 OK
+2026-04-20 11:44:32.635 [info]: [API] POST https://www.automationexercise.com/api/createAccount | Data: {"name":"Tyler Hamill","email":"test_mo6svanv_0ueO5@mailinator.com","password":"Test@3GfH2xhX","title":"Mrs","birth_date":"15","birth_month":"3","birth_year":"1988","firstname":"Tyler","lastname":"Hamill","company":"Tremblay LLC","address1":"630 W 14th Street","address2":"Suite 888","country":"New Zealand","zipcode":"54117","state":"Washington","city":"Juniorfurt","mobile_number":"(795) 562-3538"}
+2026-04-20 11:44:32.695 [info]: [API] POST /searchProduct → 200 OK
+2026-04-20 11:44:32.704 [info]: [API] POST /productsList → 200 OK
+2026-04-20 11:44:32.879 [info]: [API] POST /searchProduct → 200 OK
+2026-04-20 11:44:32.932 [info]: [API] POST /createAccount → 200 OK
+2026-04-20 11:44:32.935 [info]: [API] GET https://www.automationexercise.com/api/getUserDetailByEmail | Params: {"email":"test_mo6svanv_0ueO5@mailinator.com"}
+2026-04-20 11:44:33.234 [info]: [API] GET /getUserDetailByEmail → 200 OK
+2026-04-20 11:44:33.239 [info]: [API] PUT https://www.automationexercise.com/api/updateAccount | Data: {"name":"Tyler Hamill","email":"test_mo6svanv_0ueO5@mailinator.com","password":"Test@3GfH2xhX","title":"Mrs","birth_date":"15","birth_month":"3","birth_year":"1988","firstname":"Tyler","lastname":"Hamill","company":"Updated Company Inc.","address1":"630 W 14th Street","address2":"Suite 888","country":"New Zealand","zipcode":"54117","state":"Washington","city":"Juniorfurt","mobile_number":"(795) 562-3538"}
+2026-04-20 11:44:33.541 [info]: [API] PUT /updateAccount → 200 OK
+2026-04-20 11:44:33.544 [info]: [API] DELETE https://www.automationexercise.com/api/deleteAccount | Data: {"email":"test_mo6svanv_0ueO5@mailinator.com","password":"Test@3GfH2xhX"}
+2026-04-20 11:44:34.259 [info]: [API] DELETE /deleteAccount → 200 OK

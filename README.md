@@ -247,10 +247,10 @@ npm run allure:report    # Generate + open in browser
 **Includes:** Step-level breakdown · Screenshots on failure · Videos on retry · Response attachments · Trend graphs
 
 #### Allure Dashboard — Overview
-![Allure Report Dashboard](docs/screenshots/allure-report.png)
+![Allure Report Dashboard](https://raw.githubusercontent.com/ajays0011/Playwright-Automation---FW/master/docs/screenshots/allure-report.png)
 
 #### Allure Dashboard — Suites View
-![Allure Suites View](docs/screenshots/allure-suites.png)
+![Allure Suites View](https://raw.githubusercontent.com/ajays0011/Playwright-Automation---FW/master/docs/screenshots/allure-suites.png)
 
 ---
 
@@ -260,7 +260,7 @@ npx playwright show-report
 ```
 
 #### Playwright Report — Test Results
-![Playwright HTML Report](docs/screenshots/playwright-report.png)
+![Playwright HTML Report](https://raw.githubusercontent.com/ajays0011/Playwright-Automation---FW/master/docs/screenshots/playwright-report.png)
 
 ---
 

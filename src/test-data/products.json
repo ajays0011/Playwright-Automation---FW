@@ -1,0 +1,8 @@
+{
+  "searchTerms": ["top", "tshirt", "dress", "jeans", "saree"],
+  "expectedProducts": {
+    "top": ["Top"],
+    "tshirt": ["Tshirt"],
+    "dress": ["Dress"]
+  }
+}

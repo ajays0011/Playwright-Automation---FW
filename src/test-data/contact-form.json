@@ -1,0 +1,8 @@
+{
+  "validSubmission": {
+    "name": "Test User",
+    "email": "contact_test@mailinator.com",
+    "subject": "Test Subject - Automation",
+    "message": "This is an automated test message for the Contact Us form."
+  }
+}

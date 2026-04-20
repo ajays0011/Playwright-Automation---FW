@@ -1,0 +1,135 @@
+name: Playwright Tests
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      test_suite:
+        description: 'Test suite to run (all, smoke, regression, api, ui)'
+        required: false
+        default: 'all'
+
+env:
+  BASE_URL: https://www.automationexercise.com
+  API_BASE_URL: https://www.automationexercise.com/api
+  CI: true
+  ENV: qa
+
+jobs:
+  # ============================================
+  # Test Execution with Parallel Sharding
+  # ============================================
+  test:
+    name: Tests (Shard ${{ matrix.shard }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1/4, 2/4, 3/4, 4/4]
+
+    steps:
+      - name: 📥 Checkout code
+        uses: actions/checkout@v4
+
+      - name: 🟢 Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: 📦 Install dependencies
+        run: npm ci
+
+      - name: 🎭 Install Playwright browsers
+        run: npx playwright install --with-deps chromium
+
+      - name: 🧪 Run Playwright tests
+        run: |
+          if [ "${{ github.event.inputs.test_suite }}" = "smoke" ]; then
+            npx playwright test --grep @smoke --shard=${{ matrix.shard }}
+          elif [ "${{ github.event.inputs.test_suite }}" = "regression" ]; then
+            npx playwright test --grep @regression --shard=${{ matrix.shard }}
+          elif [ "${{ github.event.inputs.test_suite }}" = "api" ]; then
+            npx playwright test tests/api/ --shard=${{ matrix.shard }}
+          elif [ "${{ github.event.inputs.test_suite }}" = "ui" ]; then
+            npx playwright test tests/ui/ --shard=${{ matrix.shard }}
+          else
+            npx playwright test --shard=${{ matrix.shard }}
+          fi
+
+      - name: 📸 Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-${{ strategy.job-index }}
+          path: test-results/
+          retention-days: 7
+
+      - name: 📊 Upload Allure results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results-${{ strategy.job-index }}
+          path: allure-results/
+          retention-days: 7
+
+      - name: 📄 Upload Playwright report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-${{ strategy.job-index }}
+          path: playwright-report/
+          retention-days: 7
+
+  # ============================================
+  # Allure Report Generation
+  # ============================================
+  report:
+    name: 📊 Generate Allure Report
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 📥 Checkout code
+        uses: actions/checkout@v4
+
+      - name: 📦 Download all Allure results
+        uses: actions/download-artifact@v4
+        with:
+          pattern: allure-results-*
+          path: allure-results-merged
+          merge-multiple: true
+
+      - name: 📊 Generate Allure Report
+        uses: simple-elf/allure-report-action@v1.9
+        with:
+          allure_results: allure-results-merged
+          allure_report: allure-report
+          allure_history: allure-history
+
+      - name: 🚀 Upload Allure Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-report
+          path: allure-report/
+          retention-days: 14
+
+      - name: 📋 Test Summary
+        if: always()
+        run: |
+          echo "## 🧪 Test Execution Summary" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| Item | Detail |" >> $GITHUB_STEP_SUMMARY
+          echo "|------|--------|" >> $GITHUB_STEP_SUMMARY
+          echo "| **Environment** | ${{ env.ENV }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Base URL** | ${{ env.BASE_URL }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Shards** | 4 |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Trigger** | ${{ github.event_name }} |" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "📊 Download the **allure-report** artifact for detailed results." >> $GITHUB_STEP_SUMMARY

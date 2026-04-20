@@ -1,0 +1,15 @@
+{
+  "validUser": {
+    "name": "TestUser Automation",
+    "email": "testuser_fw@mailinator.com",
+    "password": "Test@12345"
+  },
+  "invalidUser": {
+    "email": "invalid_user_9999@test.com",
+    "password": "WrongPass@999"
+  },
+  "existingUser": {
+    "name": "Existing User",
+    "email": "testuser_fw@mailinator.com"
+  }
+}
